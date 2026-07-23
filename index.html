@@ -3,145 +3,236 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="./img/portfolio-favicon.png" type="image/x-icon">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" crossorigin="anonymous" />
+    <title>Marko Korolija — Front-end Developer</title>
+    <meta name="description" content="Portfolio of Marko Korolija, a front-end developer working in HTML, CSS, JavaScript, Vue.js, Node.js and Ruby on Rails.">
+    <meta name="theme-color" content="#0a0a0c">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Marko Korolija — Front-end Developer">
+    <meta property="og:description" content="A selection of small, focused web projects built with HTML, CSS, JavaScript, Vue.js, Node.js and Ruby on Rails.">
+    <meta property="og:image" content="https://markok96.github.io/portfolio/img/profile.png">
+    <meta property="og:url" content="https://markok96.github.io/portfolio/">
+
+    <link rel="shortcut icon" href="./img/portfolio-favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="./img/portfolio-favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
-    <title>Portfolio - Marko</title>
 </head>
 <body>
     <header class="header">
-        <div class="logo">
-            <a href="#"><img src="./img/logo_final.png" alt=""></a>
-        </div>
-        <button class="nav-toggle">
-            <span class="hamburger"></span>
-        </button>
-        <div class="nav">
-            <ul class="nav-list">
-                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#skills">My skills</a></li>
-                <li class="nav-item"><a class="nav-link" href="#work">My Work</a></li>
-            </ul>
+        <div class="navbar">
+            <a href="#home" class="brand">Marko<span>.</span></a>
+            <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-list">
+                <span class="hamburger"></span>
+            </button>
+            <nav aria-label="Primary">
+                <ul class="nav-list" id="nav-list">
+                    <li><a class="nav-link" data-section="home" href="#home">Home</a></li>
+                    <li><a class="nav-link" data-section="skills" href="#skills">Skills</a></li>
+                    <li><a class="nav-link" data-section="work" href="#work">Work</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <section class="intro" id="home">
-        <h1 class="section-title-intro"><strong>Marko Korolija</strong></h1>
-        <img src="img/image-removebg-preview.png" alt="a picture of me" class="intro-img">
-        <p class="section-subtitle section-subtitle-intro">front-end dev</p>
-    </section>
+    <main>
+        <section class="intro" id="home">
+            <div class="intro-content">
+                <p class="eyebrow">Front-end developer</p>
+                <h1>Marko Korolija</h1>
+                <p class="intro-lede">I build clean, fast interfaces — from small experiments to full apps.</p>
+                <div class="intro-actions">
+                    <a href="#work" class="btn">See my work</a>
+                    <a href="Marko-Korolija-CV.pdf" download="Marko-Korolija-CV.pdf" class="btn btn-secondary">Download CV</a>
+                </div>
+                <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Available for work</span>
+            </div>
+            <figure class="photo-frame">
+                <picture>
+                    <source srcset="img/profile.webp" type="image/webp">
+                    <img src="img/profile.png" alt="Marko Korolija" width="577" height="432">
+                </picture>
+            </figure>
+        </section>
 
-    <section class="my-skills" id="skills">
-        <h2 class="section-title section-title-skills">My Skills</h2>
-        <div class="skills">
-            <div class="skill">
-                <h3>HTML5</h3>
-                <img src="img/html2.svg" alt="">
-                <p>Level: <span class="lvl">Advanced</span></p>
-            </div>
-            <div class="skill">
-                <h3>CSS3</h3>
-                <img src="img/css2.svg" alt="">
-                <p>Level: <span class="lvl">Intermediate</span></p>
-            </div>
-            <div class="skill">
-                <h3>JavaScript</h3>
-                <img src="img/javascript2.svg" alt="">
-                <p>Level: <span class="lvl">Intermediate</span></p>
-            </div>
-            <div class="skill">
-                <h3>Vue.js</h3>
-                <img src="img/vue.png" alt="">
-                <p>Level: <span class="lvl">Beginner</span></p>
-            </div>
-            <div class="skill">
-                <h3>NodeJS</h3>
-                <img src="img/nodejs.svg" alt="">
-                <p>Level: <span class="lvl">Beginner</span></p>
-            </div>
-            <div class="skill">
-                <h3>Ruby on Rails</h3>
-                <img src="img/rails.svg" alt="">
-                <p>Level: <span class="lvl">Beginner</span></p>
-            </div>
-        </div>
-        <a href="#work" class="btn">My Work</a>
-    </section>
+        <section class="about" id="about">
+            <p class="eyebrow">About</p>
+            <p class="about-text">I'm a full-stack developer based in Serbia, working mostly in Ruby on Rails paired with Inertia.js to bridge modern React and Vue front ends onto a Rails backend. I'm currently building product tooling at Manufaktura Koda in Novi Sad, and lately I've been folding AI-assisted workflows like Claude Code into how I build and refactor.</p>
+        </section>
 
-    <section class="my-work" id="work">
-        <h2 class="section-title">My work</h2>
-        <p class="section-subtitle section-subtitle-work">A selection of my range of work</p>
-        <div class="portfolio">
-            <div class="portfolio-item">
-                <h4>Film comparison</h2>
-                <p>Compare films based on criteria such as awards and votes. <span>Tech: HTML, CSS, JS</span></p>
+        <section class="my-skills" id="skills">
+            <p class="eyebrow">Skills</p>
+            <h2 class="section-title">Tools I build with</h2>
+            <div class="skills">
+                <div class="skill">
+                    <img src="img/rails.svg" alt="Ruby on Rails" width="40" height="40" loading="lazy">
+                    <h3>Ruby on Rails</h3>
+                </div>
+                <div class="skill">
+                    <img src="img/inertia.svg" alt="Inertia.js" width="40" height="40" loading="lazy">
+                    <h3>Inertia.js</h3>
+                </div>
+                <div class="skill">
+                    <img src="img/react.svg" alt="React" width="40" height="40" loading="lazy">
+                    <h3>React</h3>
+                </div>
+                <div class="skill">
+                    <img src="img/vue.png" alt="Vue.js" width="40" height="40" loading="lazy">
+                    <h3>Vue.js</h3>
+                </div>
+                <div class="skill">
+                    <img src="img/typescript.svg" alt="TypeScript" width="40" height="40" loading="lazy">
+                    <h3>TypeScript</h3>
+                </div>
+                <div class="skill">
+                    <img src="img/tailwindcss.svg" alt="Tailwind CSS" width="40" height="40" loading="lazy">
+                    <h3>Tailwind CSS</h3>
+                </div>
+                <div class="skill">
+                    <img src="img/git.svg" alt="Git" width="40" height="40" loading="lazy">
+                    <h3>Git</h3>
+                </div>
+                <div class="skill">
+                    <img src="img/linux.svg" alt="Linux" width="40" height="40" loading="lazy">
+                    <h3>Linux</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="my-work" id="work">
+            <p class="eyebrow">Work</p>
+            <h2 class="section-title">Selected projects</h2>
+            <div class="portfolio">
                 <a href="https://markok96.github.io/film_comparison/" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-                    <img src="img/film_comparison_full.png" alt="film comparison img" class="portfolio-img">
+                    <picture>
+                        <source srcset="img/film_comparison_full.webp" type="image/webp">
+                        <img src="img/film_comparison_full.jpg" alt="Film comparison app screenshot" class="portfolio-img" width="760" height="621" loading="lazy" decoding="async">
+                    </picture>
+                    <div class="portfolio-item-body">
+                        <h3>Film comparison</h3>
+                        <p>Compare films based on criteria such as awards and votes.</p>
+                        <p class="tags"><span>HTML</span><span>CSS</span><span>JS</span></p>
+                        <span class="view-link">View project →</span>
+                    </div>
                 </a>
-            </div>
-            <div class="portfolio-item">
-                <h4>Recipe App</h2>
-                <p>Show info and recipe for a meal specified by user. <span>Tech: Vue.js</span></p>
                 <a href="https://markok96.github.io/recipeapp/" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-                    <img src="img/portfolio-recipe.png" alt="recipe img" class="portfolio-img">
+                    <picture>
+                        <source srcset="img/portfolio-recipe.webp" type="image/webp">
+                        <img src="img/portfolio-recipe.jpg" alt="Recipe app screenshot" class="portfolio-img" width="760" height="409" loading="lazy" decoding="async">
+                    </picture>
+                    <div class="portfolio-item-body">
+                        <h3>Recipe App</h3>
+                        <p>Shows info and recipe for a meal specified by the user.</p>
+                        <p class="tags"><span>Vue.js</span></p>
+                        <span class="view-link">View project →</span>
+                    </div>
                 </a>
-            </div>
-            <div class="portfolio-item">
-                <h4>Restaurant</h4>
-                <p>Web page for a fictional restaurant.<span>Tech: HTML, CSS</span> </p>
                 <a href="https://markok96.github.io/restaurant/" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-                    <img src="img/portfolio-restaurant.jpg" alt="restaurant img" class="portfolio-img">
+                    <picture>
+                        <source srcset="img/portfolio-restaurant.webp" type="image/webp">
+                        <img src="img/portfolio-restaurant.jpg" alt="Restaurant landing page screenshot" class="portfolio-img" width="760" height="339" loading="lazy" decoding="async">
+                    </picture>
+                    <div class="portfolio-item-body">
+                        <h3>Restaurant</h3>
+                        <p>Web page for a fictional restaurant.</p>
+                        <p class="tags"><span>HTML</span><span>CSS</span></p>
+                        <span class="view-link">View project →</span>
+                    </div>
                 </a>
-            </div>
-            <div class="portfolio-item">
-                <h4>Always Outdoors</h4>
-                <p>Web page for a fictional tourist agency. <span>Tech: HTML, CSS</span></p>
                 <a href="https://markok96.github.io/always_outdoors/" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-                    <img src="img/portfolio-always-outdoors.png" alt="always outdoors img" class="portfolio-img">
+                    <picture>
+                        <source srcset="img/portfolio-always-outdoors.webp" type="image/webp">
+                        <img src="img/portfolio-always-outdoors.jpg" alt="Always Outdoors landing page screenshot" class="portfolio-img" width="760" height="823" loading="lazy" decoding="async">
+                    </picture>
+                    <div class="portfolio-item-body">
+                        <h3>Always Outdoors</h3>
+                        <p>Web page for a fictional tourist agency.</p>
+                        <p class="tags"><span>HTML</span><span>CSS</span></p>
+                        <span class="view-link">View project →</span>
+                    </div>
                 </a>
-            </div>
-            <div class="portfolio-item">
-                <h4>Weather</h4>
-                <p>Pulls weather data from an API and displays it. <span>Tech: HTML, CSS, JS</span> </p>
                 <a href="https://markok96.github.io/weatherApp/" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-                    <img src="img/portfolio-weather.png" alt="weather img" class="portfolio-img">
+                    <picture>
+                        <source srcset="img/portfolio-weather.webp" type="image/webp">
+                        <img src="img/portfolio-weather.jpg" alt="Weather app screenshot" class="portfolio-img" width="596" height="686" loading="lazy" decoding="async">
+                    </picture>
+                    <div class="portfolio-item-body">
+                        <h3>Weather</h3>
+                        <p>Pulls weather data from an API and displays it.</p>
+                        <p class="tags"><span>HTML</span><span>CSS</span><span>JS</span></p>
+                        <span class="view-link">View project →</span>
+                    </div>
                 </a>
-            </div>
-            <div class="portfolio-item">
-                <h4>Random Meal Generator</h4>
-                <p>Pulls random meal from an API and displays it to user. <span>Tech: HTML, CSS, JS</span></p>
                 <a href="https://markok96.github.io/randomMealGenerator/" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-                    <img src="img/portfolio-meal-new.png" alt="random meal generator img" class="portfolio-img">
+                    <picture>
+                        <source srcset="img/portfolio-meal-new.webp" type="image/webp">
+                        <img src="img/portfolio-meal-new.jpg" alt="Random meal generator screenshot" class="portfolio-img" width="760" height="650" loading="lazy" decoding="async">
+                    </picture>
+                    <div class="portfolio-item-body">
+                        <h3>Random Meal Generator</h3>
+                        <p>Pulls a random meal from an API and displays it to the user.</p>
+                        <p class="tags"><span>HTML</span><span>CSS</span><span>JS</span></p>
+                        <span class="view-link">View project →</span>
+                    </div>
                 </a>
-            </div>
-            <div class="portfolio-item">
-                <h4>Numguesser</h4>
-                <p>Very simple game in which user tries to guess the number. <span>Tech: HTML, CSS, JS</span></p>
                 <a href="https://markok96.github.io/numguesser/" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-                    <img src="img/numguesser.png" alt="numguesser img" class="portfolio-img">
+                    <picture>
+                        <source srcset="img/numguesser.webp" type="image/webp">
+                        <img src="img/numguesser.jpg" alt="Numguesser game screenshot" class="portfolio-img" width="600" height="532" loading="lazy" decoding="async">
+                    </picture>
+                    <div class="portfolio-item-body">
+                        <h3>Numguesser</h3>
+                        <p>A simple game in which the user tries to guess the number.</p>
+                        <p class="tags"><span>HTML</span><span>CSS</span><span>JS</span></p>
+                        <span class="view-link">View project →</span>
+                    </div>
                 </a>
-            </div>
-            <div class="portfolio-item">
-                <h4>Book Library</h4>
-                <p>Library of famous literary authors and their works. <span>Tech: Ruby On Rails</span></p>
                 <a href="https://book-library-ixm6.onrender.com/" target="_blank" rel="noopener noreferrer" class="portfolio-item">
-                    <img src="img/book-library.png" alt="book library img" class="portfolio-img">
+                    <picture>
+                        <source srcset="img/book-library.webp" type="image/webp">
+                        <img src="img/book-library.jpg" alt="Book library app screenshot" class="portfolio-img" width="474" height="412" loading="lazy" decoding="async">
+                    </picture>
+                    <div class="portfolio-item-body">
+                        <h3>Book Library</h3>
+                        <p>Library of famous literary authors and their works.</p>
+                        <p class="tags"><span>Ruby on Rails</span></p>
+                        <span class="view-link">View project →</span>
+                    </div>
                 </a>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <section class="footer" id="footer">
+    <footer class="footer" id="footer">
+        <p class="footer-lede">Let's build something together.</p>
+        <a href="mailto:mkorolija3@gmail.com" class="footer-email">mkorolija3@gmail.com</a>
         <ul class="social-list">
             <li class="social-list-item">
-                <a href="https://github.com/markok96" class="social-link">
-                    <i class="fab fa-github"></i>
+                <a href="https://www.linkedin.com/in/marko-korolija-106188200/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 448 512" width="20" height="20" fill="currentColor" aria-hidden="true">
+                        <path d="M100.28 448H7.4V149.5h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V149.5h89.08v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.28 61.9 111.28 142.3V448z"/>
+                    </svg>
+                </a>
+            </li>
+            <li class="social-list-item">
+                <a href="https://github.com/markok96" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true">
+                        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+                        0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01
+                        1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95
+                        0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27
+                        2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82
+                        1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01
+                        2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                    </svg>
                 </a>
             </li>
         </ul>
-        <a href="mailto:mkorolija3@gmail.com" class="footer-email">mkorolija3@gmail.com</a>
-    </section>
+    </footer>
 
     <script src="script.js"></script>
 </body>
