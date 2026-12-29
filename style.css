@@ -433,6 +433,15 @@ a {
 
 /* Work */
 
+.my-work .section-title {
+    margin-bottom: .5em;
+}
+
+.work-credit {
+    margin: 0 0 2.5em;
+    color: var(--ink-dim);
+}
+
 .portfolio {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
