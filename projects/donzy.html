@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donzy | Marko Korolija</title>
+    <meta name="description" content="Donzy is an app where teams share product updates with the whole company. See what it does, what I built and how it works.">
+    <meta name="theme-color" content="#0a0a0c">
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Donzy | Marko Korolija">
+    <meta property="og:description" content="An app where teams share product updates with the whole company.">
+    <meta property="og:image" content="https://markok96.github.io/portfolio/img/donzy-feed.jpg">
+    <meta property="og:url" content="https://markok96.github.io/portfolio/projects/donzy.html">
+
+    <link rel="shortcut icon" href="../img/portfolio-favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <a href="../index.html" class="brand">Marko<span>.</span></a>
+            <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-list">
+                <span class="hamburger"></span>
+            </button>
+            <nav aria-label="Primary">
+                <ul class="nav-list" id="nav-list">
+                    <li><a class="nav-link" href="../index.html#home">Home</a></li>
+                    <li><a class="nav-link" href="../index.html#skills">Skills</a></li>
+                    <li><a class="nav-link active" href="../index.html#work">Work</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="case">
+        <section class="case-intro">
+            <a class="case-back" href="../index.html#work">← All projects</a>
+            <h1>Donzy</h1>
+            <p class="case-lede">An app where teams share product updates, so the whole company knows what changed.</p>
+            <p class="tags"><span>Ruby on Rails</span><span>Inertia.js</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>LLM integration</span></p>
+            <a href="https://donzy.app/" target="_blank" rel="noopener noreferrer" class="btn">Visit Donzy</a>
+            <dl class="case-facts">
+                <div><dt>Started</dt><dd>June 2026</dd></div>
+                <div><dt>Status</dt><dd>Live, in beta</dd></div>
+            </dl>
+            <figure class="case-figure">
+                    <picture>
+                        <source srcset="../img/donzy-feed.webp" type="image/webp">
+                        <img src="../img/donzy-feed.jpg" alt="Donzy feed with two product updates, each showing its impact level, a short summary and the people who worked on it" width="1200" height="1180" decoding="async">
+                    </picture>
+                    <figcaption>The feed. All names and updates in these screenshots are made up.</figcaption>
+                </figure>
+        </section>
+
+        <section class="case-row">
+            <h2>The problem</h2>
+            <div class="case-text">
+                <p>Many teams share product news in Slack. After a while the channels get cluttered, and it's hard to find what changed last month.</p>
+                <p>Donzy keeps these updates in one place. Each one says what changed, why it matters and who worked on it. It's made for small teams and companies.</p>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>What I built</h2>
+            <div class="case-text">
+                <ul>
+                    <li>Accounts, organizations, roles and invitations</li>
+                    <li>The form for publishing updates, and the feed where people read them</li>
+                    <li>Comments, reactions and kudos for the people who did the work</li>
+                    <li>The weekly email digest</li>
+                    <li>The first Slack integration, which publishes updates to a channel</li>
+                </ul>
+                <p>I also tested the newer Slack import and sync, and fixed bugs in it.</p>
+                <figure class="case-figure">
+                    <picture>
+                        <source srcset="../img/donzy-change.webp" type="image/webp">
+                        <img src="../img/donzy-change.jpg" alt="A single product update in Donzy with a summary, contributors and emoji reactions" width="1200" height="960" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>One update, with the people who worked on it and the reactions.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>Keeping each company's data separate</h2>
+            <div class="case-text">
+                <p>All companies use the same app and the same database, so one company must never see the data of another.</p>
+                <p>Each organization has its own address, for example <code>donzy.app/acme</code>. When you open it, the app finds the organization and checks that you're a member. After that, the <code>acts_as_tenant</code> gem limits the queries for product updates to that organization.</p>
+                <p>If you try the address of a company you don't belong to, you get the same "not found" page as for a company that doesn't exist. An "access denied" page would tell you that the company uses Donzy.</p>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>Writing drafts with AI</h2>
+            <div class="case-text">
+                <p>You describe the change in your own words, and an LLM suggests a title, a summary and why it matters. The text goes into the normal form, so you can edit everything before you publish.</p>
+                <figure class="case-figure">
+                    <picture>
+                        <source srcset="../img/donzy-form.webp" type="image/webp">
+                        <img src="../img/donzy-form.jpg" alt="The form for a new update, with a Generate with AI box above the title, summary and why it matters fields" width="1200" height="845" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>The AI box fills in the fields below it.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>Sending the digest on Monday morning</h2>
+            <div class="case-text">
+                <p>Companies are in different time zones, so sending all emails at the same moment wouldn't work. A background job checks the local time of each organization and sends the digest when it's Monday, 8 in the morning there.</p>
+                <p>The email shows last week's updates for the whole company, and then the ones for your department. You can unsubscribe with a link in the email.</p>
+                <figure class="case-figure">
+                    <picture>
+                        <source srcset="../img/donzy-digest.webp" type="image/webp">
+                        <img src="../img/donzy-digest.jpg" alt="Weekly digest email with a list of product updates from the last week" width="1050" height="822" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>The weekly digest email.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <nav class="case-end" aria-label="More">
+            <a href="../index.html#work" class="btn btn-secondary">See all projects</a>
+        </nav>
+    </main>
+
+    <footer class="footer" id="footer">
+        <p class="footer-lede">Let's build something together.</p>
+        <a href="mailto:mkorolija3@gmail.com" class="footer-email">mkorolija3@gmail.com</a>
+        <ul class="social-list">
+            <li class="social-list-item">
+                <a href="https://www.linkedin.com/in/marko-korolija-106188200/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 448 512" width="20" height="20" fill="currentColor" aria-hidden="true">
+                        <path d="M100.28 448H7.4V149.5h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V149.5h89.08v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.28 61.9 111.28 142.3V448z"/>
+                    </svg>
+                </a>
+            </li>
+            <li class="social-list-item">
+                <a href="https://github.com/markok96" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true">
+                        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+                        0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01
+                        1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95
+                        0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27
+                        2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82
+                        1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01
+                        2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                    </svg>
+                </a>
+            </li>
+        </ul>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

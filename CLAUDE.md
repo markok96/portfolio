@@ -14,7 +14,7 @@ Use these rules for all text on the site: intro, project cards, meta description
 - Vary sentence length a little, so the text is not choppy.
 - Say what a product does for its users, in one sentence if possible.
 - Only claim what is true and can be backed up. Check tech tags against the project's repo. Ask Marko about habits, opinions or role instead of guessing.
-- Credit the people who helped build each project.
+- Don't name colleagues or the studio on the site. Present each one as a project Marko worked on, and list only the parts Marko built.
 
 **Avoid:**
 

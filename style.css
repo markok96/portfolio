@@ -193,6 +193,7 @@ a {
 }
 
 .nav-toggle {
+    margin-left: auto;
     padding: .25em;
     background: transparent;
     border: 0;
@@ -532,6 +533,127 @@ a {
     font-size: var(--fs-small);
     color: var(--accent);
     font-weight: 500;
+}
+
+/* Project page */
+
+.case section {
+    padding-top: 0;
+    padding-bottom: 4em;
+}
+
+.case .case-intro {
+    padding-top: 2.5em;
+}
+
+.case-back {
+    display: inline-block;
+    padding: .75em 0;
+    margin-bottom: 1.5em;
+    color: var(--ink-dim);
+    font-family: var(--ff-display);
+    font-size: var(--fs-small);
+    text-decoration: none;
+    transition: color 150ms ease-in-out;
+}
+
+.case-back:hover {
+    color: var(--accent);
+}
+
+.case-intro h1 {
+    font-size: var(--fs-h1);
+    letter-spacing: -.02em;
+}
+
+.case-lede {
+    max-width: 44ch;
+    margin: .8em 0 1.2em;
+    color: var(--ink);
+    font-size: 1.25rem;
+}
+
+.case-intro .tags {
+    margin: 0 0 1.75em;
+}
+
+.case-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25em 3.5em;
+    margin: 2.5em 0;
+    padding-top: 1.5em;
+    border-top: 1px solid var(--line);
+}
+
+.case-facts dt {
+    color: var(--ink-dim);
+    font-size: var(--fs-small);
+}
+
+.case-facts dd {
+    margin: 0;
+    font-weight: 500;
+}
+
+.case-row h2 {
+    margin-bottom: .8em;
+    font-size: 1.5rem;
+}
+
+.case-text > p,
+.case-text > ul {
+    max-width: 65ch;
+    margin: 0 0 1.1em;
+}
+
+.case-text ul {
+    padding-left: 1.2em;
+}
+
+.case-text li {
+    margin-bottom: .45em;
+}
+
+.case-text li::marker {
+    color: var(--accent);
+}
+
+.case-text code {
+    padding: .15em .4em;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, .08);
+    font-size: .9em;
+    overflow-wrap: anywhere;
+}
+
+.case-figure {
+    margin: 2em 0 0;
+}
+
+.case-figure img {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+.case-figure figcaption {
+    margin-top: .8em;
+    color: var(--ink-dim);
+    font-size: var(--fs-small);
+}
+
+.case-end {
+    padding: 0 1.5em 5em;
+    text-align: center;
+}
+
+@media (min-width: 900px) {
+    .case-row {
+        display: grid;
+        grid-template-columns: 1fr 2.2fr;
+        gap: 3em;
+    }
 }
 
 /* Footer */
