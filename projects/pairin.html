@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pairin | Marko Korolija</title>
+    <meta name="description" content="Pairin is a site where developers find a partner for learning, projects and job interviews. See what it does and how I moved it to React.">
+    <meta name="theme-color" content="#0a0a0c">
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Pairin | Marko Korolija">
+    <meta property="og:description" content="A site where developers find a partner for learning, projects and job interviews.">
+    <meta property="og:image" content="https://markok96.github.io/portfolio/img/pairin-search.jpg">
+    <meta property="og:url" content="https://markok96.github.io/portfolio/projects/pairin.html">
+
+    <link rel="shortcut icon" href="../img/portfolio-favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <a href="../index.html" class="brand">Marko<span>.</span></a>
+            <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-list">
+                <span class="hamburger"></span>
+            </button>
+            <nav aria-label="Primary">
+                <ul class="nav-list" id="nav-list">
+                    <li><a class="nav-link" href="../index.html#home">Home</a></li>
+                    <li><a class="nav-link" href="../index.html#skills">Skills</a></li>
+                    <li><a class="nav-link active" href="../index.html#work">Work</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="case">
+        <section class="case-intro">
+            <a class="case-back" href="../index.html#work">← All projects</a>
+            <h1>Pairin</h1>
+            <p class="case-lede">A site where developers find a partner for learning, projects and job interviews.</p>
+            <p class="tags"><span>Ruby on Rails</span><span>Inertia.js</span><span>React</span><span>Tailwind CSS</span></p>
+            <a href="https://pairin.dev/" target="_blank" rel="noopener noreferrer" class="btn">Visit Pairin</a>
+            <dl class="case-facts">
+                <div><dt>My work</dt><dd>November 2025 to May 2026</dd></div>
+                <div><dt>Status</dt><dd>Live</dd></div>
+            </dl>
+            <figure class="case-figure">
+                    <picture>
+                        <source srcset="../img/pairin-search.webp" type="image/webp">
+                        <img src="../img/pairin-search.jpg" alt="Pairin page with a list of partner searches and filters on the left" width="1400" height="933" decoding="async">
+                    </picture>
+                    <figcaption>The search page as it looks today. All names and searches in these screenshots are made up.</figcaption>
+                </figure>
+        </section>
+
+        <section class="case-row">
+            <h2>The problem</h2>
+            <div class="case-text">
+                <p>It's hard to keep learning when you do it alone, and many developers don't know anyone who wants to learn the same thing.</p>
+                <p>On Pairin you post what you're looking for, and other developers can apply. You talk first, and become partners if it's a good fit.</p>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>What I built</h2>
+            <div class="case-text">
+                <p>The app was built with Rails, Hotwire and Stimulus. I moved the front end to React with Inertia.js:</p>
+                <ul>
+                    <li>The homepage, navigation and page layout</li>
+                    <li>The search page with filters and infinite scroll</li>
+                    <li>The forms for posting a search and applying to one</li>
+                    <li>The profile, activity and session pages</li>
+                    <li>A shared set of components, like buttons, cards and selects</li>
+                </ul>
+                <p>The app has new features and pages since then, and they use the same React setup.</p>
+                <figure class="case-figure">
+                    <picture>
+                        <source srcset="../img/pairin-form.webp" type="image/webp">
+                        <img src="../img/pairin-form.jpg" alt="Form for a new partner search with the kind of partner, subject, commitment and description" width="1400" height="974" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>The form for a new partner search as it looks today.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>Moving one page at a time</h2>
+            <div class="case-text">
+                <p>I didn't rewrite everything at once. I moved the pages one by one, mostly with a separate pull request for each, so the changes were easier to review.</p>
+                <p>With Inertia.js, Rails still takes care of the routes, the controllers and sign-in. The controllers send data straight to the React pages, so I didn't need to build a separate API.</p>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>Sending only the needed data</h2>
+            <div class="case-text">
+                <p>With React, everything a page receives can be seen in the browser. I used Alba to choose which fields are sent, instead of sending whole database records.</p>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>Filters and infinite scroll</h2>
+            <div class="case-text">
+                <p>The filters are saved in the URL, so you can refresh the page or share a link and see the same results.</p>
+                <p>I first wrote the infinite scroll myself. Later I replaced it with the component from Inertia.js, so there is less code to maintain.</p>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>One set of components</h2>
+            <div class="case-text">
+                <p>At first, each page had its own buttons and inputs. I replaced them with shared components based on shadcn/ui, and gave them the bold style with thick borders and shadows. Now a change to a button is made in one place.</p>
+            </div>
+        </section>
+
+        <nav class="case-end" aria-label="More">
+            <a href="../index.html#work" class="btn btn-secondary">See all projects</a>
+        </nav>
+    </main>
+
+    <footer class="footer" id="footer">
+        <p class="footer-lede">Let's build something together.</p>
+        <a href="mailto:mkorolija3@gmail.com" class="footer-email">mkorolija3@gmail.com</a>
+        <ul class="social-list">
+            <li class="social-list-item">
+                <a href="https://www.linkedin.com/in/marko-korolija-106188200/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 448 512" width="20" height="20" fill="currentColor" aria-hidden="true">
+                        <path d="M100.28 448H7.4V149.5h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V149.5h89.08v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.28 61.9 111.28 142.3V448z"/>
+                    </svg>
+                </a>
+            </li>
+            <li class="social-list-item">
+                <a href="https://github.com/markok96" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true">
+                        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+                        0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01
+                        1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95
+                        0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27
+                        2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82
+                        1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01
+                        2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                    </svg>
+                </a>
+            </li>
+        </ul>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

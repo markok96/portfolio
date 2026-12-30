@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allolo | Marko Korolija</title>
+    <meta name="description" content="Allolo is a place to practice a language by talking to other learners. See what it does, what I built and how the live calls work.">
+    <meta name="theme-color" content="#0a0a0c">
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Allolo | Marko Korolija">
+    <meta property="og:description" content="A place to practice a language by talking to other learners.">
+    <meta property="og:image" content="https://markok96.github.io/portfolio/img/allolo-find.jpg">
+    <meta property="og:url" content="https://markok96.github.io/portfolio/projects/allolo.html">
+
+    <link rel="shortcut icon" href="../img/portfolio-favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <a href="../index.html" class="brand">Marko<span>.</span></a>
+            <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-list">
+                <span class="hamburger"></span>
+            </button>
+            <nav aria-label="Primary">
+                <ul class="nav-list" id="nav-list">
+                    <li><a class="nav-link" href="../index.html#home">Home</a></li>
+                    <li><a class="nav-link" href="../index.html#skills">Skills</a></li>
+                    <li><a class="nav-link active" href="../index.html#work">Work</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="case">
+        <section class="case-intro">
+            <a class="case-back" href="../index.html#work">← All projects</a>
+            <h1>Allolo</h1>
+            <p class="case-lede">A place to practice a language by talking to other learners in live voice calls.</p>
+            <p class="tags"><span>Ruby on Rails</span><span>Hotwire</span><span>LiveKit</span><span>Tailwind CSS</span></p>
+            <a href="https://allolo.app/" target="_blank" rel="noopener noreferrer" class="btn">Visit Allolo</a>
+            <dl class="case-facts">
+                <div><dt>Status</dt><dd>Live, free while in beta</dd></div>
+            </dl>
+            <figure class="case-figure">
+                    <picture>
+                        <source srcset="../img/allolo-find.webp" type="image/webp">
+                        <img src="../img/allolo-find.jpg" alt="Allolo page with rooms to join, each showing the topic, language, level and start time" width="1400" height="719" decoding="async">
+                    </picture>
+                    <figcaption>Finding a room. All names and rooms in these screenshots are made up.</figcaption>
+                </figure>
+        </section>
+
+        <section class="case-row">
+            <h2>The problem</h2>
+            <div class="case-text">
+                <p>You can learn words and grammar alone, but to get better at speaking you need other people. It's not always easy to find someone at your level.</p>
+                <p>In Allolo you choose a room with a topic, a language and a level, and you knock. If the host lets you in, you join a voice call of up to 30 minutes.</p>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>What I built</h2>
+            <div class="case-text">
+                <ul>
+                    <li>Live voice calls with LiveKit, with a lobby and a call page</li>
+                    <li>Knocks and invitations, with updates that appear without a page reload</li>
+                    <li>The My Rooms page, with everything you host, join or need to answer</li>
+                    <li>Notifications in the app and by email</li>
+                </ul>
+                <p>I also worked on sign-up, onboarding and user profiles.</p>
+                <figure class="case-figure">
+                    <picture>
+                        <source srcset="../img/allolo-my.webp" type="image/webp">
+                        <img src="../img/allolo-my.jpg" alt="My Rooms page with upcoming rooms, one knock and one invitation waiting for an answer" width="1400" height="832" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>My Rooms shows what's next and what needs an answer.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>How a call works</h2>
+            <div class="case-text">
+                <p>When the host starts a call, the app creates a room in LiveKit. Each person then gets an access token that works only for that call and only for the microphone.</p>
+                <p>LiveKit sends webhooks to the app when someone joins or leaves. These messages can arrive twice or in the wrong order, so I wrote the code to give the right result in both cases.</p>
+                <figure class="case-figure">
+                    <picture>
+                        <source srcset="../img/allolo-call.webp" type="image/webp">
+                        <img src="../img/allolo-call.jpg" alt="Live call with three people, where one is speaking and one is muted" width="1400" height="653" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>A call with three people. The green ring shows who is speaking.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>Testing the microphone first</h2>
+            <div class="case-text">
+                <p>Before you join, you can check your microphone and speaker in the lobby. You also see who is already in the call.</p>
+                <p>The list of people updates live with Turbo Streams. Only the list changes, so the microphone test keeps running.</p>
+                <figure class="case-figure">
+                    <picture>
+                        <source srcset="../img/allolo-lobby.webp" type="image/webp">
+                        <img src="../img/allolo-lobby.jpg" alt="Lobby with a microphone level, device settings and the list of people in the call" width="1400" height="669" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>The lobby before a call.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>Ending every call on time</h2>
+            <div class="case-text">
+                <p>LiveKit doesn't end the call after 30 minutes, so the app has to do it. When a call starts, I schedule a background job that closes the room at the limit.</p>
+                <p>The timer in the browser only shows the time left. The server ends the call, so it also works if someone closes the page.</p>
+            </div>
+        </section>
+
+        <section class="case-row">
+            <h2>Not sending old emails</h2>
+            <div class="case-text">
+                <p>Emails about knocks and invitations wait a little before they go out. Right before sending, the app checks if you've already answered or if the room was canceled. If so, it skips the email.</p>
+            </div>
+        </section>
+
+        <nav class="case-end" aria-label="More">
+            <a href="../index.html#work" class="btn btn-secondary">See all projects</a>
+        </nav>
+    </main>
+
+    <footer class="footer" id="footer">
+        <p class="footer-lede">Let's build something together.</p>
+        <a href="mailto:mkorolija3@gmail.com" class="footer-email">mkorolija3@gmail.com</a>
+        <ul class="social-list">
+            <li class="social-list-item">
+                <a href="https://www.linkedin.com/in/marko-korolija-106188200/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 448 512" width="20" height="20" fill="currentColor" aria-hidden="true">
+                        <path d="M100.28 448H7.4V149.5h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V149.5h89.08v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.28 61.9 111.28 142.3V448z"/>
+                    </svg>
+                </a>
+            </li>
+            <li class="social-list-item">
+                <a href="https://github.com/markok96" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true">
+                        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+                        0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01
+                        1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95
+                        0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27
+                        2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82
+                        1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01
+                        2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                    </svg>
+                </a>
+            </li>
+        </ul>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
